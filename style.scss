@@ -1,0 +1,39 @@
+*{
+    margin: 0; 
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+header{
+    background-color: #dad621;
+    display: flex; //Ativar as caixas flexiveis
+    justify-content: flex-start; // É o padrão. Os itens são postos no começo do eixo principal.
+    justify-content: flex-end; // Os itens são postos no finaldo eixo principal.
+    justify-content: center; // Os itens são postos no meio do eixo principal.
+    justify-content: space-around; // O primeiro espaço vazio do primeiro e do último são iguais.
+    justify-content: space-evenly; // O mesmo espaçamento entre os itens.
+    justify-content: space-between; //  O primeiro item fica no começo do eixo e o último item fica no final do eixo.
+    height: 10vh;
+
+
+}
+    h1 {
+        border: solid red;
+    }
+
+    nav{
+        border: solid rgb(14, 196, 29);
+        display: flex;
+        justify-content: space-evenly;
+        width: 40%;
+        align-items: flex-start; // Os itens são postos no começo do eixo Y (Verdical).
+        align-items: flex-end; // Os itens são postos no final do eixo Y ( Verdical).
+        align-items: center; // Os itens são postos no eixo Y(Verdical)
+    }
+
+    a{
+        text-decoration: none;
+        font-size: 1.5rem;
+        color: red;
+    }
